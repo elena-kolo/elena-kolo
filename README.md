@@ -33,6 +33,7 @@ English (C1, IELTS certified) · Portuguese (A2–B1) · Russian (native)
 |---|---|---|---|---|
 | Payment flow prototype analysis | Real prototype research: two payment-offer flows compared on noticeability, comprehension, and stated intent; product recommendation for a future A/B test | Quantitative Behavioral Analysis · Prototype Split-Testing · Applied Statistics & Hypothesis Testing · Data Storytelling | Python (pandas, SciPy, statsmodels), Jupyter | [Repository](https://github.com/elena-kolo/payment-flow-experimentation-analysis) · [Report (PDF)](https://github.com/elena-kolo/payment-flow-experimentation-analysis/blob/main/reports/Payment_flow_prototype_analysis_Report.pdf) |
 | A/B test design and synthetic experiment | Production A/B test plan, power and sample size, analysis on clearly labeled synthetic data | *Planned:* Applied Statistics & Hypothesis Testing · Data Storytelling | Python (statsmodels) | In progress |
+| Feed & Messaging cross-service dashboard | Superset dashboard on simulated product data: daily audience, overlap of two services, audience growth, demographics and geography; findings written up in the README | Metric Architecture & BI Dashboarding · Quantitative Behavioral Analysis · Data Storytelling | SQL (ClickHouse), Apache Superset, Git / GitHub | [Repository](https://github.com/elena-kolo/feed-messaging-dashboard) |
 
 > **Portfolio in progress.** The first project is complete. More projects are being added, including a production-style A/B test design with synthetic data. Check back soon.
 
