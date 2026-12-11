@@ -14,7 +14,7 @@ Specialized in multi-source data triangulation: combining product data, surveys,
 ## Core Competencies:
 - Analytics & Modeling: Quantitative Behavioral Analysis, Funnel & Cohort Diagnostics, Pricing Elasticity (Van Westendorp, Gabor-Granger), Feature Prioritization (Kano, TURF), Multi-Criteria Scoring Models, Applied Statistics & Hypothesis Testing, Prototype Split-Testing, Data Storytelling
 - Technical Stack: SQL, Python (pandas, NumPy, statsmodels, SciPy), Git / GitHub, Advanced Excel, Metric Architecture & BI Dashboarding (Superset, DataLens), Survey tools (SurveyMonkey, Typeform, QuestionPro)
-- - Insight Delivery: Data Storytelling, Executive Presentations, Multi-Source Triangulation, Stakeholder Management, Project Management
+- Insight Delivery: Data Storytelling, Executive Presentations, Multi-Source Triangulation, Stakeholder Management, Project Management
 
 ## Industry Experience:
 - FinTech: open banking payments, investments, cryptocurrencies, and trading
